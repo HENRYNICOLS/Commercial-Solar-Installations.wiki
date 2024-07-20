@@ -1,7 +1,7 @@
 
 At Montessori Trove, we are dedicated to bringing you carefully curated products that embody our commitment to the well-being and educational growth of your children. Allow us to introduce ourselves and share the story behind Montessori Trove.
 
-Montessori Trove began as a labor of love, driven by our passion for providing children with the[DIY kids Craft Activities](**https://www.montessoritrove.com/products/montessori-christmas-tree**) for exploration and learning. As parents of a bright and curious daughter, we embarked on a journey to create a platform that offers products meticulously developed through research and experience. Our dedication to the Montessori approach stems from its proven efficacy in nurturing young minds.
+Montessori Trove began as a labor of love, driven by our passion for providing children with the [DIY kids Craft Activities](**https://www.montessoritrove.com/products/montessori-christmas-tree**) for exploration and learning. As parents of a bright and curious daughter, we embarked on a journey to create a platform that offers products meticulously developed through research and experience. Our dedication to the Montessori approach stems from its proven efficacy in nurturing young minds.
 
 The Importance of Indoor Activities
 
